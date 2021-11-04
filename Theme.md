@@ -1,0 +1,10 @@
+
+### THE STORY:
+
+You are a young 12 year old American boy named Chunckles D. You have recently hit puberty and now resemble a full grown man. One morning when you were flexing your muscles and posing with your dad’s collection of guns in the mirror, something dawned on you. “Why should I be the only one to bear witness to my superior masculinity. I should prove myself to the world!” Without a moment to lose, you suit up into your conveniently owned battle armor and dash to the nearby local spooky mansion: the abandoned estate of the Grommit family. The mansion was abandoned many moons ago when the family was murdered by some unknown entity or entities. Everyone in the neighborhood hated the Grommits, so no one could be arsed to figure out what was the true cause of their deaths. Regardless, all the local youth avoided the building like the plague, believing it to be cursed. But not today! Today is the day you prove to the world that you are a MAN! Today is the day you go into the mansion and discover the secrets and dangers within. You must enter the building and return back outside with the family’s prized aireloom: the red key card of righteousness. Will you conquer the greatest fear of your peers? Or will you die trying?
+
+### THE TEXTURES:
+
+![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/paint.png)
+
+After looking through the internet’s vast library of WADS, I decided that I needed to make my stage creepy. Unfortunately, there aren’t a whole lot of colorful/cartoony textures for use in Quake. Rather than fighting against the main tone of the game, I decided to encourage it. Even though I have the most experience in the opposite, I want my level to be creepy and tense. Please checkout the screenshot of my custom WAD above. Notice the use of depressing grey and brown, and the blood soaked pictures. These colors and imagery would be perfect in a creepy abandoned mansion.
