@@ -6,7 +6,7 @@ What haunted house would be complete without some zombies? In Quake, zombies are
 
 ## MELEE ENEMY: monster_knight
 
-![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Knight.PNG.pnghttps://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Knight.PNG.png)
+![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Knight.PNG.png)
 
 Continuing off of the zombie cliche, nothing says spooky houses like randomly owned full sets of medieval armor coming to life and trying to cut you up. Knights can’t shoot or throw anything at the player, their only line of attack against you is to run up to you and swing their oversized swords. Hell knights can shoot at the player, but I feel my level will have more than enough projectile based enemies, and the standard knights give a nice sense of variety. Knights take more ammo to kill than the standard grunt, but not too much more. They’re a pretty middleweight enemy.
 
