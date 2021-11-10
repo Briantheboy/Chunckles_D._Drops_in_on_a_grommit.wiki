@@ -6,7 +6,7 @@ What haunted house would be complete without some zombies? In Quake, zombies are
 
 ## MELEE ENEMY: monster_knight
 
-![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Rotfish.PNG.png)
+![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Knight.PNG.pnghttps://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Knight.PNG.png)
 
 Continuing off of the zombie cliche, nothing says spooky houses like randomly owned full sets of medieval armor coming to life and trying to cut you up. Knights can’t shoot or throw anything at the player, their only line of attack against you is to run up to you and swing their oversized swords. Hell knights can shoot at the player, but I feel my level will have more than enough projectile based enemies, and the standard knights give a nice sense of variety. Knights take more ammo to kill than the standard grunt, but not too much more. They’re a pretty middleweight enemy.
 
@@ -25,6 +25,6 @@ If you were spelunking down a dank, creepy basement, what is the last thing you�
 
 ## BONUS SWARMER: monster_fish
 
-https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Rotfish.PNG.png
+![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/Rotfish.PNG.png)
 
 Alright, this is just a little bonus enemy I desire to add to my stage. While I don’t plan on having an abundance of water areas in my stage, I do have an idea of having a nasty pool area that would look even grosser if little zombie fish were inhabiting it. Quake’s fish enemy is easy to understand. Outside of the water, the fish largely ignore you. But once you’re in their water, they will rush toward you and begin nibbling at your flesh. Since they don’t require a lot of ammo to kill, the fish are lightweight swarmer enemies.
