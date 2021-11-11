@@ -70,7 +70,8 @@ As my narrative description implies, this is another room that branches off of t
 
 # Bedroom (finale)
 
-## Narrative: This is it, you finally gained access to the bedroom. This where the creatures that roam the mansion sleep, so they’re extra ticked off that you woke them up. This is the room where you carry out your plan to blow up the mansion. Fight your way through the monsters to get to the dynamite plunger that was left by a mysterious explorer many years ago, and do what the explorer wasn’t able to do: finish the mansion and its inhabitants once and for all!
+## Narrative: 
+This is it, you finally gained access to the bedroom. This where the creatures that roam the mansion sleep, so they’re extra ticked off that you woke them up. This is the room where you carry out your plan to blow up the mansion. Fight your way through the monsters to get to the dynamite plunger that was left by a mysterious explorer many years ago, and do what the explorer wasn’t able to do: finish the mansion and its inhabitants once and for all!
 
 ## Gameplay:
 This is where everything gameplay wise comes full circle. Everything you’ve learned about the different enemy types, fighting within different sized spaces, all different types of elevation, ect. comes together in this final gauntlet. You must fight your way through the hordes of enemies as you maneuver around the bedroom’s bizarre set pieces and try to make it all the way to the far end of the room so you can hit the dynamite plunger, teleport out of the building back to the courtyard, and see the rubble of the mansion you destroyed.
