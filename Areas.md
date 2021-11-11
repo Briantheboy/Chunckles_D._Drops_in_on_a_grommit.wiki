@@ -1,4 +1,4 @@
-**# Courtyard (starting area)**
+# Courtyard (starting area)
 
 ## Narrative:
 This is my very first moment on the stage. Upon the map entering, you are staring upward in awe at the marvelously large castle. The exterior looks abandoned, and yet, looks as though someone or something is trying to keep you out. Despite the ransacked appearance of the walls, door, and windows; the front door as well as many of the windows are boarded up with planks of wood. Using the front door is impossible for this reason, so the player must jump through a conveniently placed broken window that happens to not be boarded up.
@@ -8,7 +8,7 @@ There are 0 enemies in this area. Furthermore, there are no additional weapons, 
 
 
 
-**# Mainfloor**
+# Mainfloor
 
 ## Narrative: 
 After finding your way inside the building, you are met with a calm but still infested open area. This is the room guests would have first seen upon entering the mansion. For that reason, it is very grandiose and large. From here, guests would either need to go downstairs to the basement area, or go upstairs where the kitchen, bathroom, and living room are.  I want the design's layout to almost be reminiscent of the first floor of Princess Peach’s castle in Mario 64, except far more unnerving and creepy.
@@ -18,7 +18,7 @@ This room works like a hub for the map as a whole. From here, the player can eit
 
 
 
-**# Basement/Kinky Dungeon**
+# Basement/Kinky Dungeon
 
 ## Narrative:
 Mister and Misses Grommit had some interesting hobbies during their time on this planet: tennis, croquet, crossstitiching, hardcore BDSM. For this reason, the husband and wife duo decided it was necessary to build a downstairs dungeon in their home. As chain, whips, and dildos lay scattered on the floor, you must battle your way through the foul ogres and grunts that now use this section of the mansion as their rec room. This section of the house is quite long and dangerous, so taking advantage of hiding behind and/or on top of the many torture devices around the place to get the best shot at the monsters would be wise. Make it to the end of the basement to get to the emergency exit that leads to the mansion's outdoor pool.
@@ -28,7 +28,7 @@ Utilizing clever cover and verticality is the name of the game in this stage. Th
 
 
 
-**# Pool**
+# Pool
 
 ## Narrative:
 The Grommit family loved to take dips in their outdoor pool every now and then, unfortunately no one has been able to clean it up since then; so god only knows what kind of rare bacteria now call the pool their home. Luckily there are some nice algae-eating fish in the pool who’ll keep the algae away. Unfortunately, those same fish love the taste of human flesh a lot more than they like algae. Swim with caution!
@@ -38,7 +38,7 @@ This is a smaller area; it’s more so just an addon to the already long basemen
 
 
 
-**# Living room**
+# Living room
 
 ## Narrative:
 Since the Grommit family were huge fans of the Mediknights (a local sports team), their entire living room is filled to the brim with paraphernalia relating to the team. This included having several life sized figurines of the team’s knightly mascot. Yet, for whatever paranormal reason, the figurines have come to life and feel the need to kill you. As you attempt to make it around the complex pieces of furniture and expensive conversation pieces that lay standing presently around the living room, the knights will make it their life goals to find you and cut you down to size.
@@ -48,7 +48,7 @@ This room introduces the knight enemies. Since the knight enemies are only able 
 
 
 
-**# Kitchen**
+# Kitchen
 
 ## Narrative:
 Branching out of the living room is the Grommit family’s robust kitchen and dining area. Filled to the brim with only the highest quality cooking equipment and utensils, the mansion's hostile zombie chefs will make sure to fulfill your daily requirement of protein...through the use of their own flesh that they chuck at you. But don’t worry, if these respawning nuisances are giving you a headache, you can grab the rocket launcher at the end of the stage and give the zombies what they really deserve!
@@ -58,7 +58,7 @@ This is one of the two rooms that lead out of the living room area. As already h
 
 
 
-**# Bathroom**
+# Bathroom
 
 ## Narrative:
 Since the Grommit family loved to be prepared for guests they never had, and because they just liked to show off their disgusting wealth, the bathrooms of the mansion are enormous, even maze-like. Furthermore, the Grommit family were huge advocates of gender-based segregation; therefore, there are both a men’s side and a women’s side left for you to go spelunking and battling in. Just remember, everybody poops. This includes chainsaw-wielding ogres and grunts who won’t take kindly to you opening up their stall when they’re occupied. They’ll surely be pissed (get it...because it’s a bathroom….okay I’ll get my coat…)
@@ -68,7 +68,7 @@ As my narrative description implies, this is another room that branches off of t
 
 
 
-**# Bedroom (finale)**
+# Bedroom (finale)
 
 ## Narrative: 
 This is it, you finally gained access to the bedroom. This where the creatures that roam the mansion sleep, so they’re extra ticked off that you woke them up. This is the room where you carry out your plan to blow up the mansion. Fight your way through the monsters to get to the dynamite plunger that was left by a mysterious explorer many years ago, and do what the explorer wasn’t able to do: finish the mansion and its inhabitants once and for all!
