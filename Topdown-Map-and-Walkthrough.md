@@ -1,4 +1,8 @@
-# LIVING/REC ROOM:
+### **Please note: Decisions of ammunition, weapon, and health pickup locations are still being made. Just because a few instances of these are labeled on the maps, doesn't mean those are the only instances of such items being located**
+
+
+
+# LIVING/REC ROOM
 
 ## Map:
 
