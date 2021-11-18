@@ -1,4 +1,4 @@
-### LIVING/REC ROOM:
+# LIVING/REC ROOM:
 
 (1.) This is the room you can access by going upstairs in the main hall area of the mansion. The stage begins with a very open view of a medium sized room. The walls are decorated with posters and props that relate to a medieval themed sports team. In the middle of the room is a billiards table with a design to fit in with the rest of the medieval presentation. At the far end of the room is a tall bookcase, with two full sets of medieval knights armor standing erect in front of it. The armor doesn't appear to be sentient when you enter the room; but once you begin making your way through the room, the armor suddenly begins to move and run towards the player. This is the first time the Quake Knight enemies are used in this level, so they’re status of being alive should hopefully be a surprise to the player. The player must act quickly to kill the knights. A good strategy would be to hop on top of the billiards table and use the verticality to your advantage as the knights are unable to jump up onto it with you.
 
