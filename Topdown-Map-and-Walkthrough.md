@@ -2,7 +2,7 @@
 
 
 
-# LIVING/REC ROOM
+# Living/Rec Room
 
 ## Map:
 
