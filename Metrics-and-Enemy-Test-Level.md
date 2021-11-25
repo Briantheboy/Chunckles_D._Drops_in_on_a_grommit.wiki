@@ -1,7 +1,9 @@
 # Metrics
 
 **How many Quake units for your narrowest path you want to use?**
+
 128
+
 **How wide is the standard path?**
 256
 **How wide are standard doorways?**
