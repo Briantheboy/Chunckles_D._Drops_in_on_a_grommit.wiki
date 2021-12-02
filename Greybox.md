@@ -1,2 +1,5 @@
+# The Map's Greybox is complete
+
+I was shocked by how different designing a Quake single player map is compared to a multiplayer map. Sure, all my practice with Trechbroom carried over, but the design work feels almost completely different. My design process for this map was to more or less focus on making each floor at a time. In other words, I started from the top floors and worked my way downwards while occasionally backtracking to touch things up on previously “finished” floors. My map is far from complete as it is still missing many of the architectural details I want for the final version, but I will be sure to continue working on adding them in the coming days. Anyways, feel free to check out this playthrough of what I have so far.
 
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=KJ7F8_vxPvU)](https://www.youtube.com/watch?v=KJ7F8_vxPvU)
