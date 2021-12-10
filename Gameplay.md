@@ -4,4 +4,4 @@
 
 
 If you want to see more of my map's progress, check out this video...
-https://yt-embed.herokuapp.com/embed?v=IziOuYIs3vM
+e.g. https://www.youtube.com/watch?v=IziOuYIs3vM
