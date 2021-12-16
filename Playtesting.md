@@ -16,5 +16,5 @@ Overall, this is what people thought of my stage’s professionalism:
 
 ![](https://github.com/Briantheboy/Chunckles_D._Drops_in_on_a_grommit/blob/main/Image/diagram%20(1).png)
 
-Obviously, I’m not satisfied that the majority think it was “sort of” professional. I need to really take their criticisms to heart and turn my level into something that feels really tight to play. I want to make my level feel more like something the original developers of Quake would have made.
+Obviously, I’m not satisfied that the majority think it was “sort of” professional. I need to really take their criticisms to heart and turn my level into something that feels really tight to play. I want to make my level feel more like something the original developers of _Quake_ would have made.
 
